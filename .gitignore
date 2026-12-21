@@ -1,0 +1,67 @@
+# .NET build output
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+artifacts/
+publish/
+*.nupkg
+*.snupkg
+*.symbols.nupkg
+project.lock.json
+project.fragment.lock.json
+
+# Test output
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+coverage*.json
+coverage*.xml
+*.opencover.xml
+
+# Visual Studio / MSBuild
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.rsuser
+*.cache
+*.tmp
+*.log
+msbuild.log
+msbuild.err
+msbuild.wrn
+
+# JetBrains Rider / ReSharper
+.idea/
+*.DotSettings.user
+_ReSharper*/
+*.Rider*
+
+# Visual Studio Code
+.vscode/
+
+# NuGet
+packages/
+*.nuget.props
+*.nuget.targets
+.nuget/
+
+# Local secrets and environment
+.env
+.env.*
+appsettings.Local.json
+appsettings.Development.json
+secrets.json
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
